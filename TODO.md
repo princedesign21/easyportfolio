@@ -1,0 +1,6 @@
+- [x] Improve navbar for mobile: make it more compact and user-friendly
+- [x] Enhance hero section spacing and readability on mobile
+- [x] Optimize portfolio form layout: increase input sizes, better spacing, touch-friendly
+- [x] Improve portfolio preview: better section spacing, responsive image gallery
+- [x] Adjust button sizes and padding for mobile touch targets
+- [x] Test the mobile dashboard layout by opening index.html
